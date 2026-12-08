@@ -21,6 +21,10 @@ layers = [
   { child = "U+007C", off_x = 2, off_y = 0, blend = 1, xform = 0 },
   { child = "U+007C", off_x = -2, off_y = 0, blend = 1, xform = 0 },
 ]
+[glyphs.".Iotify"]
+layers = [
+  { child = "U+01C0", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+]
 [glyphs.".J_3"]
 layers = [
   { child = "U+004A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
@@ -1225,10 +1229,6 @@ layers = [
 layers = [
   { child = "U+0045", off_x = 7, off_y = 0, blend = 0, xform = 1 },
 ]
-[glyphs."U+018F"]
-layers = [
-  { child = "U+04D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
-]
 [glyphs."U+0190"]
 layers = [
   { child = "U+A7AB", off_x = 7, off_y = 0, blend = 0, xform = 1 },
@@ -1650,10 +1650,6 @@ layers = [
 layers = [
   { child = ".g_sans", off_x = 0, off_y = 0, blend = 0, xform = 0 },
   { child = "U+02CA", off_x = 0, off_y = 0, blend = 0, xform = 0 },
-]
-[glyphs."U+01F6"]
-layers = [
-  { child = "U+050A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
 ]
 [glyphs."U+01F8"]
 layers = [
@@ -2293,10 +2289,6 @@ layers = [
   { child = "U+004F", off_x = 0, off_y = 0, blend = 0, xform = 0 },
   { child = "U+00B7", off_x = 0, off_y = 1, blend = 0, xform = 0 },
 ]
-[glyphs."U+0299"]
-layers = [
-  { child = "U+0432", off_x = 0, off_y = 0, blend = 0, xform = 0 },
-]
 [glyphs."U+029B"]
 layers = [
   { child = "U+0262", off_x = 0, off_y = 0, blend = 0, xform = 0 },
@@ -2926,6 +2918,371 @@ layers = [
 layers = [
   { child = "U+03FE", off_x = 7, off_y = 0, blend = 0, xform = 1 },
 ]
+[glyphs."U+0400"]
+layers = [
+  { child = "U+0415", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0300", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0401"]
+layers = [
+  { child = "U+0415", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0402"]
+layers = [
+  { child = "U+040B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002C", off_x = 2, off_y = 1, blend = 0, xform = 0 },
+]
+[glyphs."U+0403"]
+layers = [
+  { child = "U+0413", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0301", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0404"]
+layers = [
+  { child = "U+0421", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0335", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0406"]
+layers = [
+  { child = "U+0049", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0407"]
+layers = [
+  { child = "U+0406", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0408"]
+layers = [
+  { child = "U+037F", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+040B"]
+layers = [
+  { child = ".h_4", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0335", off_x = 0, off_y = 4, blend = 0, xform = 0 },
+]
+[glyphs."U+040C"]
+layers = [
+  { child = "U+041A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0301", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+040D"]
+layers = [
+  { child = "U+0418", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0300", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+040E"]
+layers = [
+  { child = "U+0423", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0306", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+040F"]
+layers = [
+  { child = "U+041F", off_x = 0, off_y = 9, blend = 0, xform = 2 },
+  { child = ".desc_cyr", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0410"]
+layers = [
+  { child = "U+0391", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0412"]
+layers = [
+  { child = "U+0392", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0413"]
+layers = [
+  { child = "U+0393", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0415"]
+layers = [
+  { child = "U+0395", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0417"]
+layers = [
+  { child = "U+0045", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+0418"]
+layers = [
+  { child = "U+039D", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+0419"]
+layers = [
+  { child = "U+0418", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0306", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+041C"]
+layers = [
+  { child = "U+039C", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+041D"]
+layers = [
+  { child = "U+0397", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+041E"]
+layers = [
+  { child = "U+039F", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+041F"]
+layers = [
+  { child = "U+03A0", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0420"]
+layers = [
+  { child = "U+03A1", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0421"]
+layers = [
+  { child = "U+03F9", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0422"]
+layers = [
+  { child = "U+03A4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0424"]
+layers = [
+  { child = "U+03A6", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0425"]
+layers = [
+  { child = "U+03A7", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0429"]
+layers = [
+  { child = "U+0428", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+042D"]
+layers = [
+  { child = "U+0404", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+0430"]
+layers = [
+  { child = "U+0061", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0432"]
+layers = [
+  { child = "U+0299", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0437"]
+layers = [
+  { child = "U+025C", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0438"]
+layers = [
+  { child = "U+1D0E", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0439"]
+layers = [
+  { child = "U+0438", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+043D"]
+layers = [
+  { child = "U+029C", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+043E"]
+layers = [
+  { child = "U+006F", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0440"]
+layers = [
+  { child = "U+0070", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0441"]
+layers = [
+  { child = "U+0063", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0442"]
+layers = [
+  { child = "U+1D1B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0444"]
+layers = [
+  { child = "U+0278", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0449"]
+layers = [
+  { child = "U+0448", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+044D"]
+layers = [
+  { child = "U+0441", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+  { child = "U+2010", off_x = 1, off_y = -1, blend = 0, xform = 0 },
+]
+[glyphs."U+044F"]
+layers = [
+  { child = "U+1D19", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0450"]
+layers = [
+  { child = "U+0435", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02CB", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0451"]
+layers = [
+  { child = "U+0435", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0452"]
+layers = [
+  { child = "U+045B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".hook", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0453"]
+layers = [
+  { child = "U+0433", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02CA", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0455"]
+layers = [
+  { child = "U+0073", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0457"]
+layers = [
+  { child = "U+0456", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002D", off_x = 0, off_y = 3, blend = 1, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0458"]
+layers = [
+  { child = "U+03F3", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+045B"]
+layers = [
+  { child = "U+04BB", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0335", off_x = -1, off_y = 2, blend = 0, xform = 0 },
+]
+[glyphs."U+045C"]
+layers = [
+  { child = "U+043A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02CA", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+045D"]
+layers = [
+  { child = "U+0438", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02CB", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+045E"]
+layers = [
+  { child = "U+0443", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+045F"]
+layers = [
+  { child = "U+043F", off_x = 0, off_y = 5, blend = 0, xform = 2 },
+  { child = ".desc_cyr", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0468"]
+layers = [
+  { child = "U+0466", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".Iotify", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0469"]
+layers = [
+  { child = "U+0467", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".iotify", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+046C"]
+layers = [
+  { child = "U+046A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".Iotify", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+046D"]
+layers = [
+  { child = "U+046B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".iotify", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+046E"]
+layers = [
+  { child = "U+0417", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002E", off_x = -2, off_y = 1, blend = 1, xform = 0 },
+  { child = ".swash", off_x = 9, off_y = -3, blend = 0, xform = 3 },
+  { child = ".swash", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0306", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+046F"]
+layers = [
+  { child = "U+0437", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002E", off_x = -2, off_y = 1, blend = 1, xform = 0 },
+  { child = ".swash", off_x = 9, off_y = -3, blend = 0, xform = 3 },
+  { child = ".swash", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0472"]
+layers = [
+  { child = "U+03F4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0473"]
+layers = [
+  { child = "U+0275", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0474"]
+layers = [
+  { child = "U+039B", off_x = 0, off_y = 9, blend = 0, xform = 2 },
+  { child = "U+007C", off_x = 2, off_y = 0, blend = 1, xform = 0 },
+  { child = ".hook_above", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0475"]
+layers = [
+  { child = ".hook_above", off_x = 0, off_y = -4, blend = 0, xform = 0 },
+  { child = "U+002E", off_x = 1, off_y = 1, blend = 1, xform = 0 },
+  { child = "U+0076", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0476"]
+layers = [
+  { child = "U+0474", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+030F", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0477"]
+layers = [
+  { child = "U+0475", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".dblgrave", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0478"]
+layers = [
+  { child = ".O_3", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+  { child = ".y_3", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0479"]
+layers = [
+  { child = ".o_3", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+  { child = ".y_3", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+047A"]
+layers = [
+  { child = "U+041E", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0027", off_x = 0, off_y = -7, blend = 0, xform = 0 },
+  { child = "U+0027", off_x = 0, off_y = 1, blend = 0, xform = 0 },
+]
+[glyphs."U+047B"]
+layers = [
+  { child = "U+043E", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0027", off_x = 0, off_y = -7, blend = 0, xform = 0 },
+  { child = "U+0027", off_x = 0, off_y = -3, blend = 0, xform = 0 },
+]
+[glyphs."U+047C"]
+layers = [
+  { child = ".cyr_Omega_d1", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".beaut_cyr_omega", off_x = 0, off_y = 3, blend = 0, xform = 0 },
+]
+[glyphs."U+047D"]
+layers = [
+  { child = "U+03C9", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".beaut_cyr_omega", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+047E"]
+layers = [
+  { child = "U+0460", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0311", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0311", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+047F"]
+layers = [
+  { child = "U+0461", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".invbreve", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+  { child = ".invbreve", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
 [glyphs."U+0485"]
 layers = [
   { child = "U+0314", off_x = 0, off_y = 0, blend = 0, xform = 0 },
@@ -2938,9 +3295,640 @@ layers = [
 layers = [
   { child = "U+0484", off_x = 7, off_y = 0, blend = 0, xform = 1 },
 ]
+[glyphs."U+048A"]
+layers = [
+  { child = ".tail_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".I_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0306", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+048B"]
+layers = [
+  { child = ".tail_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".i_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0492"]
+layers = [
+  { child = "U+0413", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0335", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0493"]
+layers = [
+  { child = "U+0433", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0335", off_x = -1, off_y = -2, blend = 0, xform = 0 },
+  { child = "U+00B7", off_x = 2, off_y = 0, blend = 1, xform = 0 },
+]
+[glyphs."U+0494"]
+layers = [
+  { child = "U+0068", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".topbar", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".hook", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0495"]
+layers = [
+  { child = "U+0068", off_x = 0, off_y = -1, blend = 0, xform = 0 },
+  { child = "U+0335", off_x = 0, off_y = 2, blend = 0, xform = 0 },
+  { child = "U+0335", off_x = 0, off_y = 3, blend = 1, xform = 0 },
+  { child = "U+005F", off_x = 0, off_y = 1, blend = 1, xform = 0 },
+  { child = ".hook", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0496"]
+layers = [
+  { child = "U+0416", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0497"]
+layers = [
+  { child = "U+0436", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0498"]
+layers = [
+  { child = "U+0417", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00B8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0499"]
+layers = [
+  { child = "U+0437", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00B8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+049A"]
+layers = [
+  { child = "U+041A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+049B"]
+layers = [
+  { child = "U+043A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+049E"]
+layers = [
+  { child = "U+041A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+2010", off_x = -2, off_y = 3, blend = 0, xform = 0 },
+]
+[glyphs."U+049F"]
+layers = [
+  { child = "U+043A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+01C0", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+2010", off_x = -2, off_y = 3, blend = 0, xform = 0 },
+]
+[glyphs."U+04A2"]
+layers = [
+  { child = ".H_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04A3"]
+layers = [
+  { child = ".en_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04A4"]
+layers = [
+  { child = ".H_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00AF", off_x = 2, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04A5"]
+layers = [
+  { child = ".en_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00AF", off_x = 2, off_y = -4, blend = 0, xform = 0 },
+]
+[glyphs."U+04AA"]
+layers = [
+  { child = "U+03F9", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00B8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04AB"]
+layers = [
+  { child = "U+03F2", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00B8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04AC"]
+layers = [
+  { child = "U+0422", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04AD"]
+layers = [
+  { child = "U+0442", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04B0"]
+layers = [
+  { child = "U+04AE", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002D", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04B1"]
+layers = [
+  { child = "U+04AF", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002D", off_x = 0, off_y = -4, blend = 0, xform = 0 },
+]
+[glyphs."U+04B2"]
+layers = [
+  { child = "U+0425", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04B3"]
+layers = [
+  { child = "U+0445", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04B4"]
+layers = [
+  { child = "U+0426", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00AF", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04B5"]
+layers = [
+  { child = "U+0446", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00AF", off_x = -2, off_y = -4, blend = 0, xform = 0 },
+]
+[glyphs."U+04B6"]
+layers = [
+  { child = ".Che_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04B7"]
+layers = [
+  { child = ".che_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04B8"]
+layers = [
+  { child = "U+0427", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0335", off_x = 8, off_y = 1, blend = 0, xform = 6 },
+]
+[glyphs."U+04B9"]
+layers = [
+  { child = "U+0447", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+2010", off_x = 7, off_y = -1, blend = 0, xform = 6 },
+]
+[glyphs."U+04BB"]
+layers = [
+  { child = "U+0068", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04BE"]
+layers = [
+  { child = "U+04BC", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04BF"]
+layers = [
+  { child = "U+04BD", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C0"]
+layers = [
+  { child = "U+0406", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C1"]
+layers = [
+  { child = "U+0416", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0306", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C2"]
+layers = [
+  { child = "U+0436", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C3"]
+layers = [
+  { child = "U+041A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C4"]
+layers = [
+  { child = "U+043A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C5"]
+layers = [
+  { child = ".El_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".tail_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C6"]
+layers = [
+  { child = ".el_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".tail_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C7"]
+layers = [
+  { child = "U+A726", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C8"]
+layers = [
+  { child = "U+043D", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".hook", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04C9"]
+layers = [
+  { child = ".H_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".tail_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04CA"]
+layers = [
+  { child = ".en_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".tail_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04CB"]
+layers = [
+  { child = "U+0427", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04CC"]
+layers = [
+  { child = "U+0447", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D0"]
+layers = [
+  { child = "U+0410", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0306", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D1"]
+layers = [
+  { child = "U+0430", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D2"]
+layers = [
+  { child = "U+0410", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D3"]
+layers = [
+  { child = "U+0430", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D4"]
+layers = [
+  { child = "U+00C6", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D6"]
+layers = [
+  { child = "U+0415", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0306", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D7"]
+layers = [
+  { child = "U+0435", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D8"]
+layers = [
+  { child = "U+018F", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04D9"]
+layers = [
+  { child = "U+0435", off_x = 7, off_y = 5, blend = 0, xform = 3 },
+]
+[glyphs."U+04DA"]
+layers = [
+  { child = "U+04D8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04DB"]
+layers = [
+  { child = "U+04D9", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04DC"]
+layers = [
+  { child = "U+0416", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04DD"]
+layers = [
+  { child = "U+0436", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04DE"]
+layers = [
+  { child = "U+0417", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04DF"]
+layers = [
+  { child = "U+0437", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04E2"]
+layers = [
+  { child = "U+0418", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0304", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04E3"]
+layers = [
+  { child = "U+0438", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02C9", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04E4"]
+layers = [
+  { child = "U+0418", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04E5"]
+layers = [
+  { child = "U+0438", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04E6"]
+layers = [
+  { child = "U+041E", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04E7"]
+layers = [
+  { child = "U+043E", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04E8"]
+layers = [
+  { child = "U+0472", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04E9"]
+layers = [
+  { child = "U+0473", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04EA"]
+layers = [
+  { child = "U+04E8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04EB"]
+layers = [
+  { child = "U+04E9", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04EC"]
+layers = [
+  { child = "U+042D", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04ED"]
+layers = [
+  { child = "U+044D", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04EE"]
+layers = [
+  { child = "U+0423", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0304", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04EF"]
+layers = [
+  { child = "U+0443", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02C9", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F0"]
+layers = [
+  { child = "U+0423", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F1"]
+layers = [
+  { child = "U+0443", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F2"]
+layers = [
+  { child = "U+0423", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+030B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F3"]
+layers = [
+  { child = "U+0443", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02DD", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F4"]
+layers = [
+  { child = "U+0427", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F5"]
+layers = [
+  { child = "U+0447", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F6"]
+layers = [
+  { child = "U+0413", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = -3, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F7"]
+layers = [
+  { child = "U+0433", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = -3, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F8"]
+layers = [
+  { child = "U+042B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0308", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04F9"]
+layers = [
+  { child = "U+044B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04FA"]
+layers = [
+  { child = "U+0492", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002E", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04FB"]
+layers = [
+  { child = "U+0493", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002E", off_x = -1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04FC"]
+layers = [
+  { child = "U+0425", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04FD"]
+layers = [
+  { child = "U+0445", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+04FE"]
+layers = [
+  { child = "U+0425", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+002D", off_x = 0, off_y = 2, blend = 0, xform = 0 },
+]
+[glyphs."U+050A"]
+layers = [
+  { child = "U+01F6", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0510"]
+layers = [
+  { child = "U+0417", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+0511"]
+layers = [
+  { child = "U+0437", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+0512"]
+layers = [
+  { child = "U+041B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0513"]
+layers = [
+  { child = "U+043B", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+051A"]
+layers = [
+  { child = "U+041E", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".swash", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+051B"]
+layers = [
+  { child = "U+0071", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+051C"]
+layers = [
+  { child = "U+0057", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+051D"]
+layers = [
+  { child = "U+0077", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+051E"]
+layers = [
+  { child = "U+041A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0060", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+051F"]
+layers = [
+  { child = "U+043A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+02C8", off_x = 2, off_y = -2, blend = 2, xform = 0 },
+  { child = "U+0060", off_x = 1, off_y = -3, blend = 0, xform = 0 },
+]
+[glyphs."U+0526"]
+layers = [
+  { child = ".Shha_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0527"]
+layers = [
+  { child = ".h_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0528"]
+layers = [
+  { child = ".H_4", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+0529"]
+layers = [
+  { child = ".en_cyr_4", off_x = 1, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0321", off_x = -2, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+052E"]
+layers = [
+  { child = ".El_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+052F"]
+layers = [
+  { child = ".el_cyr_4", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".desc_cyr", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+1435"]
+layers = [
+  { child = "U+003E", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 2, blend = 0, xform = 0 },
+]
+[glyphs."U+1448"]
+layers = [
+  { child = "U+003C", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+00A8", off_x = 0, off_y = 2, blend = 0, xform = 0 },
+]
+[glyphs."U+1D02"]
+layers = [
+  { child = "U+00E6", off_x = 7, off_y = 5, blend = 0, xform = 3 },
+]
+[glyphs."U+1D03"]
+layers = [
+  { child = "U+0432", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = "U+0336", off_x = 0, off_y = -2, blend = 0, xform = 0 },
+]
+[glyphs."U+1D04"]
+layers = [
+  { child = "U+0063", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
 [glyphs."U+1D08"]
 layers = [
   { child = "U+025B", off_x = 7, off_y = 5, blend = 0, xform = 3 },
+]
+[glyphs."U+1D09"]
+layers = [
+  { child = "U+0069", off_x = 7, off_y = 5, blend = 0, xform = 3 },
+]
+[glyphs."U+1D0E"]
+layers = [
+  { child = "U+0274", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+1D10"]
+layers = [
+  { child = "U+1D04", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+1D11"]
+layers = [
+  { child = "U+006F", off_x = 6, off_y = -1, blend = 0, xform = 6 },
+]
+[glyphs."U+1D12"]
+layers = [
+  { child = "U+1D10", off_x = 6, off_y = -1, blend = 0, xform = 6 },
+]
+[glyphs."U+1D13"]
+layers = [
+  { child = "U+00F8", off_x = 6, off_y = -1, blend = 0, xform = 6 },
+]
+[glyphs."U+1D14"]
+layers = [
+  { child = "U+0153", off_x = 7, off_y = 5, blend = 0, xform = 3 },
+]
+[glyphs."U+1D17"]
+layers = [
+  { child = "U+1D16", off_x = 0, off_y = 5, blend = 0, xform = 2 },
+]
+[glyphs."U+1D19"]
+layers = [
+  { child = "U+0280", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+1D1A"]
+layers = [
+  { child = "U+0280", off_x = 7, off_y = 5, blend = 0, xform = 3 },
+]
+[glyphs."U+1D1D"]
+layers = [
+  { child = "U+0075", off_x = 6, off_y = -1, blend = 0, xform = 6 },
+]
+[glyphs."U+1D1E"]
+layers = [
+  { child = "U+0075", off_x = 6, off_y = -1, blend = 0, xform = 6 },
+  { child = "U+002D", off_x = 5, off_y = -1, blend = 1, xform = 6 },
+  { child = "U+00A8", off_x = 7, off_y = -1, blend = 0, xform = 6 },
+]
+[glyphs."U+1D1F"]
+layers = [
+  { child = "U+006D", off_x = 1, off_y = 6, blend = 0, xform = 5 },
+]
+[glyphs."U+1D20"]
+layers = [
+  { child = "U+0076", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+1D21"]
+layers = [
+  { child = "U+0077", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+]
+[glyphs."U+1D22"]
+layers = [
+  { child = "U+007A", off_x = 0, off_y = 0, blend = 0, xform = 0 },
 ]
 [glyphs."U+2011"]
 layers = [
@@ -3077,6 +4065,11 @@ layers = [
 [glyphs."U+276F"]
 layers = [
   { child = "U+276E", off_x = 7, off_y = 0, blend = 0, xform = 1 },
+]
+[glyphs."U+A726"]
+layers = [
+  { child = "U+041D", off_x = 0, off_y = 0, blend = 0, xform = 0 },
+  { child = ".hook", off_x = 0, off_y = 0, blend = 0, xform = 0 },
 ]
 [glyphs."U+A727"]
 layers = [
